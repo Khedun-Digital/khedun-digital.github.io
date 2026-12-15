@@ -1,0 +1,68 @@
+[
+  {
+    "slug":"exocortexos","title":"ExoCortexOS","domain":"Personal intelligence","status":"Concept design",
+    "visual":"A conceptual orbit diagram showing personal context around a common interface.",
+    "summary":"A personal AI system for bringing useful context into everyday decisions, learning and follow-through.",
+    "problem":"Notes, tasks and conversations are easy to capture and hard to retrieve at the moment they matter.",
+    "approach":"Start with explicit, user-controlled capture and a lightweight daily briefing. Explore searchable memory and optional audio or wearable inputs after that interaction is useful.",
+    "progress":"The project is in concept design. Ambient interfaces, physiological integration and context-aware orchestration are proposed capabilities.",
+    "next":"Prototype a daily loop that captures one item, surfaces it at the right moment and lets the user correct or dismiss it.",
+    "contribution":"Help design a low-friction interaction for capturing and retrieving one useful piece of context.",
+    "links":[]
+  },
+  {
+    "slug":"digital-patient-access","title":"Digital Patient Access","domain":"Public healthcare","status":"Prototype",
+    "visual":"An abstract floor plan with a route between two points, illustrating patient wayfinding.",
+    "summary":"Exploring how simple, multilingual websites could help patients and caregivers understand their care and navigate public hospitals.",
+    "problem":"Patients and families need timely answers about where to go, what to bring and what to expect.",
+    "approach":"Start with one departmental journey. Explore plain-language English and isiZulu resources, QR and print access, and simple wayfinding. A possible study could measure caregiver understanding of a specific journey.",
+    "progress":"A departmental website prototype exists. Facility approval, a live pilot and research approval are pending. The effect on patient understanding has yet to be measured.",
+    "next":"Work with a clinical team and caregivers to agree on the information people most need and a practical way to assess understanding.",
+    "contribution":"Help review plain-language content, isiZulu accessibility, navigation or study design.",
+    "links":[]
+  },
+  {
+    "slug":"time-indexed-knowledge-graph","title":"Time-Indexed Knowledge Graph","domain":"Knowledge engineering","status":"Architecture concept",
+    "visual":"A conceptual time series of linked notes across successive intervals.",
+    "summary":"A way to trace how ideas, decisions and projects change over time across conversations, notes and documents.",
+    "problem":"Search can recover an individual note while losing the chain of decisions that gave it meaning.",
+    "approach":"Store timestamps and provenance with each item. Combine semantic search with time filters and explicit relationships between projects, ideas and source notes.",
+    "progress":"The architecture is exploratory. Search quality, graph usefulness and learning analytics remain to be evaluated.",
+    "next":"Index a small, consented or synthetic corpus and compare time-aware retrieval with keyword search on concrete questions.",
+    "contribution":"Help define a provenance model or design a retrieval benchmark with synthetic data.",
+    "links":[]
+  },
+  {
+    "slug":"focus-audio-lab","title":"Focus Audio Lab","domain":"Cognition & sound","status":"Research exploration",
+    "visual":"Layered waveforms illustrating sound as an experimental input.",
+    "summary":"Investigating research on sound and attention, with a view to building an independent, reproducible audio generator.",
+    "problem":"Focus audio packages many effects together, making it difficult to isolate which aspects of the sound affect a given task.",
+    "approach":"Review auditory stimulation studies by task, stimulus and comparator. Build simple, independently generated sound conditions if there is a clear question worth testing.",
+    "progress":"This is a research exploration. Any proposed effect on attention is a hypothesis. There are no project findings.",
+    "next":"Choose one outcome and document a listening protocol with a comparator, volume and exposure duration.",
+    "contribution":"Help screen the literature, design the comparison or build reproducible audio tooling.",
+    "links":[]
+  },
+  {
+    "slug":"medical-intelligence-tools","title":"Medical Intelligence Tools","domain":"Clinical education","status":"Concept collection",
+    "visual":"A schematic showing structured inputs, visual interpretation and clinical education as related blocks.",
+    "summary":"Early ideas for clinical education, visualisation and practical tools that reduce friction in medical workflows.",
+    "problem":"Learners and clinicians often assemble information from disconnected resources under time pressure.",
+    "approach":"Start with educational workflows and synthetic cases. Explore visual learning tools and templates with explicit provenance before investigating clinical applications.",
+    "progress":"These are educational and workflow concepts. No regulated product, clinical validation or deployment is claimed.",
+    "next":"Choose one educational task and build a demo with original synthetic material.",
+    "contribution":"Identify a high-friction learning workflow or help review a synthetic teaching case.",
+    "links":[]
+  },
+  {
+    "slug":"human-performance-lab","title":"Human Performance Lab","domain":"Exercise & recovery","status":"Experiment design",
+    "visual":"Concentric lines and measurement points representing repeated observations over time.",
+    "summary":"An evidence-informed exploration of exercise, recovery, sleep and what wearable measurements can tell us over time.",
+    "problem":"Wearables provide many signals, but their reliability and usefulness vary with the device and the question.",
+    "approach":"Frame one question at a time, track a meaningful baseline and keep notes on context and confounders. Treat device readings as estimates and protect personal data.",
+    "progress":"The lab is in experiment design. No personal metrics, treatment claims or experimental findings are published.",
+    "next":"Write a protocol for a repeatable exercise and recovery measure, including how to handle missing data.",
+    "contribution":"Help design a reproducible protocol or a portable data format for longitudinal records.",
+    "links":[]
+  }
+]

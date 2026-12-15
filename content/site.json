@@ -1,0 +1,29 @@
+{
+  "name": "Kyle Bryce Khedun",
+  "fullName": "Kyle Bryce Khedun",
+  "description": "South African medical doctor building and exploring at the intersection of medicine, artificial intelligence and human performance.",
+  "headline": "Medical Doctor | AI & Open-Source Builder | Digital Health, Human Performance & Cognitive Augmentation",
+  "bios": {
+    "short": "Kyle Bryce Khedun is a South African medical doctor exploring how AI and software can improve healthcare, learning and everyday performance.",
+    "medium": "Kyle Bryce Khedun is a South African medical doctor and software builder. He develops early prototypes and explores research questions in digital patient access, personal knowledge systems and human performance. His work brings clinical reasoning and software together to test practical ideas and share what he learns.",
+    "extended": "Kyle Bryce Khedun is a South African medical doctor whose work spans clinical reasoning, software development and research exploration. His Digital Patient Access initiative explores how departmental websites and multilingual information could help families navigate public healthcare. Through ExoCortexOS and a time-indexed knowledge graph, he is developing ideas for using AI to support learning and decision-making. He is also interested in how wearables and personal experiments can help people understand performance and recovery. His longer-term ambition is to bring clinicians, engineers, researchers and designers together to build open tools and investigate questions they could not answer alone."
+  },
+  "links": [],
+  "fields": [
+    {"name":"Medicine & health","topics":["Clinical reasoning","Digital health","Scientific research"],"body":"How can better information improve the decisions patients, families and clinicians make?"},
+    {"name":"Intelligence & knowledge","topics":["Artificial intelligence","Knowledge engineering","Neuroscience and cognition"],"body":"How can we retrieve the right context at the right time, and make our own thinking easier to examine?"},
+    {"name":"Engineering & venture","topics":["Software engineering","Open-source technology","Personal automation","Entrepreneurship"],"body":"What is the smallest tool worth building, and what would it take for other people to use and maintain it?"},
+    {"name":"Human performance","topics":["Human performance","Wearable technology","Human-computer interaction","Augmented and virtual reality"],"body":"Which signals help us learn about performance, and which interfaces make those signals actionable?"}
+  ],
+  "method": [
+    {"name":"Observe","body":"Start with a specific source of friction. Write down who experiences it and when it happens."},
+    {"name":"Question","body":"Define the problem and what would count as an improvement."},
+    {"name":"Research","body":"Review the evidence, talk to people affected by the problem and look for existing tools."},
+    {"name":"Design","body":"Choose an approach and identify which assumption you can test first."},
+    {"name":"Build","body":"Make the smallest prototype someone can actually try."},
+    {"name":"Test","body":"Compare against a baseline. Record what changed and where the test could mislead."},
+    {"name":"Reflect","body":"Look at what surprised you, what failed and what still needs an answer."},
+    {"name":"Iterate","body":"Change what the evidence supports and run the next test."},
+    {"name":"Share","body":"Document the approach, the limits and how someone else can contribute."}
+  ]
+}

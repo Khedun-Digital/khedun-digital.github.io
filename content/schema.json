@@ -1,0 +1,57 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"KBK portfolio content",
+  "description":"Entry contracts for site.json, projects.json and notes.json",
+  "$defs":{
+    "link":{
+      "type":"object","required":["label","url"],"additionalProperties":false,
+      "properties":{"label":{"type":"string","minLength":1},"url":{"type":"string","pattern":"^(https://|mailto:)"}}
+    },
+    "slug":{"type":"string","pattern":"^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "field":{
+      "type":"object","required":["name","body","topics"],"additionalProperties":false,
+      "properties":{"name":{"type":"string"},"body":{"type":"string"},"topics":{"type":"array","items":{"type":"string"}}}
+    },
+    "methodStep":{
+      "type":"object","required":["name","body"],"additionalProperties":false,
+      "properties":{"name":{"type":"string"},"body":{"type":"string"}}
+    },
+    "site":{
+      "type":"object","required":["name","fullName","description","headline","bios","links","fields","method"],
+      "additionalProperties":false,
+      "properties":{
+        "name":{"type":"string"},"fullName":{"type":"string"},"description":{"type":"string"},"headline":{"type":"string"},
+        "bios":{"type":"object","required":["short","medium","extended"],"additionalProperties":{"type":"string"}},
+        "links":{"type":"array","items":{"$ref":"#/$defs/link"}},
+        "fields":{"type":"array","minItems":4,"maxItems":4,"items":{"$ref":"#/$defs/field"}},
+        "method":{"type":"array","minItems":9,"maxItems":9,"items":{"$ref":"#/$defs/methodStep"}}
+      }
+    },
+    "project":{
+      "type":"object",
+      "required":["slug","title","domain","status","visual","summary","problem","approach","progress","next","contribution","links"],
+      "additionalProperties":false,
+      "properties":{
+        "slug":{"$ref":"#/$defs/slug"},"title":{"type":"string"},"domain":{"type":"string"},
+        "status":{"enum":["Concept design","Prototype","Architecture concept","Research exploration","Concept collection","Experiment design","In development","Testing","Deployed","Archived"]},
+        "visual":{"type":"string"},"summary":{"type":"string"},"problem":{"type":"string"},
+        "approach":{"type":"string"},"progress":{"type":"string"},"next":{"type":"string"},"contribution":{"type":"string"},
+        "links":{"type":"array","items":{"$ref":"#/$defs/link"}}
+      }
+    },
+    "note":{
+      "type":"object",
+      "required":["slug","title","category","status","summary","date","minutes","paragraphs","references","related"],
+      "additionalProperties":false,
+      "properties":{
+        "slug":{"$ref":"#/$defs/slug"},"title":{"type":"string"},"category":{"type":"string"},
+        "status":{"enum":["planned","draft","published"]},"summary":{"type":"string"},
+        "date":{"type":["string","null"],"format":"date"},"minutes":{"type":["integer","null"],"minimum":1},
+        "paragraphs":{"type":"array","items":{"type":"string"}},"references":{"type":"array","items":{"$ref":"#/$defs/link"}},
+        "related":{"type":"array","items":{"$ref":"#/$defs/slug"}}
+      },
+      "if":{"properties":{"status":{"const":"published"}}},
+      "then":{"properties":{"date":{"type":"string"},"minutes":{"type":"integer"},"paragraphs":{"minItems":1}}}
+    }
+  }
+}

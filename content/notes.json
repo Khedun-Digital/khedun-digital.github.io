@@ -1,0 +1,5 @@
+[
+  {"slug":"wayfinding-and-understanding","title":"Could better wayfinding improve caregiver understanding?","category":"Research design","status":"planned","summary":"Designing a measurable question for the patient access prototype.","date":null,"minutes":null,"paragraphs":[],"references":[],"related":["digital-patient-access"]},
+  {"slug":"building-time-aware-memory","title":"What would time-aware memory look like?","category":"Build log","status":"planned","summary":"A first architecture for preserving where an idea came from and what happened next.","date":null,"minutes":null,"paragraphs":[],"references":[],"related":["time-indexed-knowledge-graph","exocortexos"]},
+  {"slug":"measure-focus-audio","title":"How would I test focus audio?","category":"Literature review","status":"planned","summary":"Separating the audio stimulus, the task and the outcome before building a prototype.","date":null,"minutes":null,"paragraphs":[],"references":[],"related":["focus-audio-lab"]}
+]

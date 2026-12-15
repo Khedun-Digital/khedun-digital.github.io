@@ -1,0 +1,127 @@
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title" data-chapter="Home">
+    <div class="hero-stage">
+      <span class="hero-mark" aria-hidden="true">KBK</span>
+      <span class="hero-orbit" aria-hidden="true"></span>
+      <figure class="hero-visual" data-portrait>
+        <div class="hero-figure">
+          <img class="profile mono" src="assets/portrait-left-mono.webp" srcset="assets/portrait-left-mono-432.webp 432w, assets/portrait-left-mono.webp 864w" sizes="(max-width: 650px) 79vw, 462px" width="864" height="1008" fetchpriority="high" alt="Kyle Bryce Khedun in left profile">
+          <img class="profile colour" src="assets/portrait-left-colour.webp" srcset="assets/portrait-left-colour-432.webp 432w, assets/portrait-left-colour.webp 864w" sizes="(max-width: 650px) 79vw, 462px" width="864" height="1008" alt="" decoding="async" fetchpriority="low">
+          <canvas class="portrait-canvas" aria-hidden="true" hidden></canvas>
+        </div>
+        <figcaption class="portrait-caption">
+          <button type="button" class="portrait-toggle" aria-pressed="false" hidden><span aria-hidden="true"></span> Colour</button>
+        </figcaption>
+      </figure>
+      <div class="shell hero-copy">
+        <p class="eyebrow hero-kicker">Portfolio &amp; Personal Lab</p>
+        <h1 id="hero-title"><span>Kyle Bryce</span> <span>Khedun</span></h1>
+        <div class="hero-intro">
+          <p class="hero-role">Doctor. Builder. <em>Explorer.</em></p>
+          <p class="hero-description">I explore how medicine, AI and software can improve the way we live, think and work.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore my work</a>
+            <a class="button secondary" href="#collaborate">Build with me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="shell hero-index">
+      <span class="eyebrow"><i class="status-dot" aria-hidden="true"></i> Based in South Africa</span>
+      <a class="eyebrow scroll-link" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+      <a class="eyebrow hero-contact" href="#collaborate">Open to collaboration</a>
+    </div>
+  </section>
+
+  <section class="section shell" id="about" data-chapter="About">
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="eyebrow section-label">Beyond medicine</p>
+        <h2 class="section-title">I want to know how things <em>could work better.</em></h2>
+        <p>Medicine taught me to recognise patterns, understand complex systems and make decisions with incomplete information. Building software gives me a way to act on the problems that keep coming up.</p>
+        <p>That might mean designing a clearer path through a hospital, making a personal knowledge system easier to search, or setting up an experiment to see which parts of a routine actually matter.</p>
+        <a class="text-link" href="about/">Read my bio</a>
+      </div>
+      <figure class="about-photo">
+        <img src="assets/portrait-three-quarter.webp" width="544" height="632" alt="Kyle Bryce Khedun in three-quarter profile" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <blockquote class="manifesto">
+      <p class="eyebrow section-label">Why I build</p>
+      <p>Curiosity is where I start. <em>A useful tool is what I’m after.</em></p>
+      <footer>When I’m curious about a problem, I look at the evidence, try what already exists and build something small enough to test.</footer>
+    </blockquote>
+  </section>
+
+  <section class="fields-section section" id="fields" data-chapter="Interests" data-nav-section="about">
+    <div class="shell">
+      <div class="section-header">
+        <div><p class="eyebrow section-label">Fields of exploration</p><h2 class="section-title">Where my interests <em>meet.</em></h2></div>
+        <p>Clinical reasoning shapes how I test ideas. Software lets me turn those ideas into tools. Human performance gives me a place to ask what those tools are actually doing.</p>
+      </div>
+      {{fields}}
+    </div>
+  </section>
+
+  <section class="projects-section section" id="projects" data-chapter="Projects">
+    <div class="shell">
+      <div class="section-header">
+        <div><p class="eyebrow section-label">Selected projects</p><h2 class="section-title">Work in <em>progress.</em></h2></div>
+        <p>Early prototypes, research questions and systems I’d like to make useful. Each project records where it stands and what I want to test next.</p>
+      </div>
+      {{projects}}
+      <div class="open-source" id="open-source">
+        <h3>Open source</h3>
+        <p>I’m working toward sharing code, methods and documentation that others can reuse. For each project, the first step is making it clear what can be tested and where outside expertise would help.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shell" id="method" data-chapter="Method" data-nav-section="projects">
+    <div class="section-header">
+      <div><p class="eyebrow section-label">My operating system</p><h2 class="section-title">How I work <em>through a problem.</em></h2></div>
+      <p>I use this loop to turn observations into experiments. If an assumption fails, I trace it back to the step where I made it.</p>
+    </div>
+    {{method}}
+  </section>
+
+  <section class="lab-section section" id="lab" data-chapter="The Lab">
+    <div class="shell lab-grid">
+      <div>
+        <p class="eyebrow section-label">The Human Experiment</p>
+        <h2 class="section-title">What can I learn <em>by measuring?</em></h2>
+        <p>I’m interested in how exercise, sleep, recovery and learning interact over time. The lab is where I turn that interest into small, repeatable experiments and examine what wearables, observations and AI can each contribute.</p>
+        <a class="text-link" href="projects/human-performance-lab/">Explore the Human Performance Lab</a>
+      </div>
+      <ul class="lab-topics" aria-label="Research themes">
+        <li><b>Performance &amp; recovery</b><span>Exercise physiology, sleep and physical performance</span></li>
+        <li><b>Learning &amp; cognition</b><span>Neuroplasticity, behaviour and metacognition</span></li>
+        <li><b>Data &amp; agency</b><span>Health data ownership and human–AI collaboration</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section shell" id="notes" data-chapter="Field Notes">
+    <div class="section-header">
+      <div><p class="eyebrow section-label">Field Notes</p><h2 class="section-title">Thinking <em>in public.</em></h2></div>
+      <p>A journal for research notes, technical tutorials and experiments, including the ones that change my mind.</p>
+    </div>
+    {{notes}}
+  </section>
+
+  <section class="collaborate-section section" id="collaborate" data-chapter="Collaborate">
+    <div class="shell">
+      <div class="section-header">
+        <div><p class="eyebrow section-label">A future innovation collective</p><h2 class="section-title">What could we <em>build together?</em></h2></div>
+        <div class="collab-intro"><p>I’d like to meet doctors, engineers, researchers, designers and entrepreneurs who enjoy understanding difficult problems and building things together.</p><p>With time, I’d like to form a multidisciplinary collective that develops open tools, studies how they work and turns promising ideas into ventures.</p></div>
+      </div>
+      <div class="collab-grid" id="contact">
+        <div>
+          <h3>Ways to collaborate</h3>
+          <p>Review a research question, help shape a prototype, share a workflow worth improving or contribute to an open-source build.</p>
+        </div>
+        {{contact}}
+      </div>
+    </div>
+  </section>
+</main>

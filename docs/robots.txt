@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khedun-digital.github.io/sitemap.xml
